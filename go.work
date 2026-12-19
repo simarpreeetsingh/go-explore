@@ -3,6 +3,7 @@ go 1.26.6
 use (
 	.
 	./lib/linkedlist
-	./lib/stack
+	./lib/logger
 	./lib/queue
+	./lib/stack
 )
